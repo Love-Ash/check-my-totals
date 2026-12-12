@@ -20,7 +20,7 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "Check My Totals",
-    "shortDescription": "Trace changes in spreadsheet totals",
+    "shortDescription": "Trace changes in totals",
     "longDescription": "Compare local CSV and TSV files. See how new orders, removed refunds and changes to existing orders affect your total. If keys repeat, the report explains why it cannot match the individual rows. Check a delivery folder against a JSON checklist for missing files, row counts and field types. The skills request reports with labels hidden. Counts and amounts remain visible. Requires Python 3.10 or later on your desktop.",
     "developerName": "Minjae Kwon",
     "category": "Productivity",
@@ -33,6 +33,7 @@
     "brandColor": "#1034CA",
     "logo": "./assets/icon.png",
     "composerIcon": "./assets/icon.png",
+    "termsOfServiceURL": "https://github.com/Love-Ash/check-my-totals/blob/main/codex-plugins/check-my-totals/LICENSE",
     "privacyPolicyURL": "https://github.com/Love-Ash/check-my-totals/blob/main/plugins/check-my-totals/PRIVACY.md",
     "capabilities": [
       "Reconcile CSV and TSV totals",
