@@ -1,0 +1,20 @@
+{
+  "name": "workbench",
+  "interface": {
+    "displayName": "Task Workbench"
+  },
+  "plugins": [
+    {
+      "name": "task-workbench",
+      "source": {
+        "source": "local",
+        "path": "./codex-plugins/task-workbench"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

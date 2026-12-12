@@ -1,0 +1,15 @@
+{
+  "name": "workbench",
+  "metadata": {
+    "description": "Compare tables and check delivery requirements in chat."
+  },
+  "owner": {
+    "name": "Minjae Kwon (Ash)"
+  },
+  "plugins": [
+    {
+      "name": "task-workbench",
+      "source": "./plugins/task-workbench"
+    }
+  ]
+}

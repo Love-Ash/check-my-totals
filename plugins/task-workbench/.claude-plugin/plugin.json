@@ -1,0 +1,23 @@
+{
+  "name": "task-workbench",
+  "displayName": "Task Workbench",
+  "version": "0.2.0",
+  "description": "Reconcile two small tables pasted into chat. Check a redacted inventory against delivery requirements and distinguish failed checks from missing evidence.",
+  "author": {
+    "name": "Minjae Kwon (Ash)",
+    "url": "https://github.com/Love-Ash"
+  },
+  "homepage": "https://github.com/Love-Ash/task-workbench",
+  "repository": "https://github.com/Love-Ash/task-workbench",
+  "license": "MIT",
+  "keywords": [
+    "csv",
+    "tsv",
+    "data-quality",
+    "validation",
+    "json",
+    "reconciliation"
+  ],
+  "privacyPolicyUrl": "https://github.com/Love-Ash/task-workbench/blob/main/plugins/task-workbench/PRIVACY.md",
+  "supportUrl": "https://github.com/Love-Ash/task-workbench/issues"
+}
