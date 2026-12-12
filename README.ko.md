@@ -1,4 +1,4 @@
-![Task Workbench. 검은 고양이가 접힌 주문표에서 빨간 줄 하나를 끌어낸다.](docs/assets/cover.png)
+![Task Workbench. 검은 고양이가 접힌 주문표에서 빨간 줄 하나를 끌어낸다.](docs/assets/cover-small.png)
 
 # Task Workbench
 

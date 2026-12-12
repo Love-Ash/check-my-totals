@@ -1,5 +1,3 @@
-![Task Workbench. A black cat pulls a red row from a folded spreadsheet.](assets/ledger.png)
-
 # Task Workbench
 
 Paste two small tables into one message to find out why a total changed. Or paste a delivery checklist and an inventory to see what you can sign off on.
