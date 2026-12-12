@@ -1,0 +1,23 @@
+{
+  "name": "check-my-totals",
+  "displayName": "Check My Totals",
+  "version": "0.3.0",
+  "description": "Compare two small tables pasted into chat to see why a total changed. Check a list of files against your requirements and flag gaps in the evidence.",
+  "author": {
+    "name": "Minjae Kwon (Ash)",
+    "url": "https://github.com/Love-Ash"
+  },
+  "homepage": "https://github.com/Love-Ash/check-my-totals",
+  "repository": "https://github.com/Love-Ash/check-my-totals",
+  "license": "MIT",
+  "keywords": [
+    "csv",
+    "tsv",
+    "data-quality",
+    "validation",
+    "json",
+    "reconciliation"
+  ],
+  "privacyPolicyUrl": "https://github.com/Love-Ash/check-my-totals/blob/main/plugins/check-my-totals/PRIVACY.md",
+  "supportUrl": "https://github.com/Love-Ash/check-my-totals/issues"
+}

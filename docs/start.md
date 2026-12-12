@@ -4,16 +4,16 @@
 
 ## 저장소 가져오기
 
-개별 스킬을 설치하거나 여러 요청으로 나눌 필요는 없다. [README의 첫 요청문](../README.md#가져와서-사용하기)을 제공된 Codex에 한 번 전달하면 저장소 전체를 가져오고 [START.md](../START.md)에 따라 필요한 스킬을 읽도록 요청할 수 있다. 아래는 명령을 직접 실행할 때의 절차다.
+개별 스킬을 설치하거나 여러 요청으로 나눌 필요는 없다. [README의 첫 요청문](../README.ko.md#과제에-쓸-도구를-함께-가져오려면)을 제공된 Codex에 한 번 전달하면 저장소 전체를 가져오고 [START.md](../START.md)에 따라 필요한 스킬을 읽도록 요청할 수 있다. 아래는 명령을 직접 실행할 때의 절차다.
 
 제공된 Codex에게 실제 과제의 작업 폴더와 지침을 먼저 확인하게 한다. 공개 GitHub 접근이 허용됐다면 해당 폴더에서 아래 명령을 실행하게 한다. 직접 터미널을 쓸 수 있는 환경에서는 같은 명령을 직접 실행할 수 있다.
 
 ```sh
-git clone https://github.com/Love-Ash/task-workbench.git .prep/task-workbench
-git -C .prep/task-workbench rev-parse HEAD
+git clone https://github.com/Love-Ash/check-my-totals.git .prep/check-my-totals
+git -C .prep/check-my-totals rev-parse HEAD
 ```
 
-`.prep/task-workbench`가 이미 있으면 덮어쓰지 않고 다른 빈 경로를 정한다. clone 결과와 커밋을 확인한 뒤 README와 스킬을 읽는다. 개인 구독 로그인이나 API 키는 필요하지 않다. 저장소 가져오기에 실패했다면 환경의 안내를 확인하고, 준비물 없이 제공된 프로젝트 도구로 진행한다.
+`.prep/check-my-totals`가 이미 있으면 덮어쓰지 않고 다른 빈 경로를 정한다. clone 결과와 커밋을 확인한 뒤 README와 스킬을 읽는다. 개인 구독 로그인이나 API 키는 필요하지 않다. 저장소 가져오기에 실패했다면 환경의 안내를 확인하고, 준비물 없이 제공된 프로젝트 도구로 진행한다.
 
 ## 첫 요청문
 
@@ -21,8 +21,8 @@ clone한 위치가 위와 같을 때 아래 요청문을 사용한다. 다른 �
 
 ```text
 실제 과제 원문, 제공 파일과 기존 프로젝트 지침을 먼저 확인해 주세요.
-.prep/task-workbench/README.md와 .prep/task-workbench/AGENTS.md를 참고 자료로 읽고,
-.prep/task-workbench/.agents/skills/task-steering/SKILL.md를 적용해 주세요.
+.prep/check-my-totals/README.md와 .prep/check-my-totals/AGENTS.md를 참고 자료로 읽고,
+.prep/check-my-totals/.agents/skills/task-steering/SKILL.md를 적용해 주세요.
 과제 유형에 맞으면 tabular-analysis 또는 app-delivery의 SKILL.md를 추가로 읽으세요.
 필수 산출물과 제약, 아직 정해지지 않은 정책, 실제 확인 방법을 먼저 정리한 뒤
 필수 흐름부터 구현하고 실행 결과로 검증해 주세요.
@@ -39,7 +39,7 @@ OpenAI 공식 문서는 Codex가 현재 작업 경로부터 저장소 루트까�
 $task-steering 실제 과제의 필수 출력과 검증 기준을 정리해 주세요.
 ```
 
-과제 폴더 아래 `.prep/task-workbench`에 가져온 경우, 그 하위 저장소의 스킬이 상위 과제 세션에서 자동으로 인식된다고 가정하지 않는다. 이때는 첫 요청문처럼 SKILL.md의 실제 경로를 읽게 한다. 파일을 읽었는지와 그 지침을 작업에 어떻게 적용할지 확인하면 된다. 스킬 등록 성공으로 표현하지 않는다.
+과제 폴더 아래 `.prep/check-my-totals`에 가져온 경우, 그 하위 저장소의 스킬이 상위 과제 세션에서 자동으로 인식된다고 가정하지 않는다. 이때는 첫 요청문처럼 SKILL.md의 실제 경로를 읽게 한다. 파일을 읽었는지와 그 지침을 작업에 어떻게 적용할지 확인하면 된다. 스킬 등록 성공으로 표현하지 않는다.
 
 스킬 하나만 다른 폴더에 복사하면 같은 저장소의 문서와 도구를 가리키는 상대 링크가 깨질 수 있다. 묶음을 통째로 유지한다. 시험 환경의 버전을 업데이트하거나 전역 설정을 고쳐 검색 기능을 맞추려 하지 않는다.
 
@@ -50,7 +50,7 @@ $task-steering 실제 과제의 필수 출력과 검증 기준을 정리해 주�
 실제 구현이나 분석 결과가 나온 뒤 필요한 스킬을 읽힌다.
 
 ```text
-.prep/task-workbench/.agents/skills/artifact-checking/SKILL.md를 읽고,
+.prep/check-my-totals/.agents/skills/artifact-checking/SKILL.md를 읽고,
 실제 요구사항을 정상 사례와 알려진 오류로 검증해 주세요.
 실행한 명령과 관찰 결과, 아직 확인하지 못한 항목을 구분해 주세요.
 ```
@@ -58,7 +58,7 @@ $task-steering 실제 과제의 필수 출력과 검증 기준을 정리해 주�
 Python이 있으면 보조 도구를 실제 과제의 열과 파일명에 맞춰 실행할 수 있다. 도구 명령은 [실행 조건](tools.md)에 있다. 프로젝트에 이미 적합한 테스트가 있으면 그 테스트를 우선한다.
 
 ```text
-.prep/task-workbench/.agents/skills/explain-artifact/SKILL.md를 읽고,
+.prep/check-my-totals/.agents/skills/explain-artifact/SKILL.md를 읽고,
 지금 결과물의 입력부터 출력까지 처리 흐름을 실제 파일로 짚어 주세요.
 중요한 선택의 이유와 대안, 직접 검증한 부분과 실패 조건을 확인하고
 제가 설명할 수 있는지 연습할 질문을 주세요.

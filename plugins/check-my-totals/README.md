@@ -1,4 +1,4 @@
-# Task Workbench
+# Check My Totals
 
 Paste two small tables into one message to find out why a total changed. Or paste a delivery checklist and an inventory to see what you can sign off on.
 
@@ -42,4 +42,4 @@ Fix the shortfall first. To finish the check, confirm the summary exists and sha
 
 Use the same alias for each ID in both tables. Omit names, confidential values and unrelated columns. The two skills work only with what you paste into chat. They do not open files, run programs or send data to another service.
 
-[Privacy](PRIVACY.md) · [MIT license](LICENSE) · [Support](https://github.com/Love-Ash/task-workbench/issues)
+[Privacy](PRIVACY.md) · [MIT license](LICENSE) · [Support](https://github.com/Love-Ash/check-my-totals/issues)

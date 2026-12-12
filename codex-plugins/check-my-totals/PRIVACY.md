@@ -1,6 +1,6 @@
-# Task Workbench privacy notice
+# Check My Totals privacy notice
 
-This notice covers the Claude and OpenAI editions of Task Workbench 0.2.0, maintained by Minjae Kwon.
+This notice covers the Claude and OpenAI editions of Check My Totals 0.3.0, maintained by Minjae Kwon.
 
 ## Claude edition
 
@@ -16,4 +16,4 @@ If you run a tool without redaction, the output can contain original labels, has
 
 The developer receives no copy of your files, reports or conversations through these skills. The package has no analytics or developer-operated storage. The host handles conversations, tool results, logs and any separate uploads under your account settings, organization policies and its own privacy terms. Local copies and backups remain under your control or your storage provider's retention settings.
 
-For questions, contact the maintainer through the Task Workbench issue tracker on GitHub. Issues are public. Keep private records, credentials, file paths and report contents out of your request.
+For questions, contact the maintainer through the Check My Totals issue tracker on GitHub. Issues are public. Keep private records, credentials, file paths and report contents out of your request.

@@ -1,14 +1,14 @@
 {
-  "name": "workbench",
+  "name": "check-my-totals",
   "interface": {
-    "displayName": "Task Workbench"
+    "displayName": "Check My Totals"
   },
   "plugins": [
     {
-      "name": "task-workbench",
+      "name": "check-my-totals",
       "source": {
         "source": "local",
-        "path": "./codex-plugins/task-workbench"
+        "path": "./codex-plugins/check-my-totals"
       },
       "policy": {
         "installation": "AVAILABLE",

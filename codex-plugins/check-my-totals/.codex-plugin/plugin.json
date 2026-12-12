@@ -1,13 +1,13 @@
 {
-  "name": "task-workbench",
-  "version": "0.2.0",
-  "description": "Find duplicate keys and invalid amounts in CSV or TSV files. Compare totals by group and check delivered files against a JSON contract. Runs locally with Python 3.10 or later.",
+  "name": "check-my-totals",
+  "version": "0.3.0",
+  "description": "Trace changes in CSV and TSV totals by group, find repeated IDs and check a folder against a JSON checklist. Runs locally with Python 3.10 or later.",
   "author": {
     "name": "Minjae Kwon (Ash)",
     "url": "https://github.com/Love-Ash"
   },
-  "homepage": "https://github.com/Love-Ash/task-workbench",
-  "repository": "https://github.com/Love-Ash/task-workbench",
+  "homepage": "https://github.com/Love-Ash/check-my-totals",
+  "repository": "https://github.com/Love-Ash/check-my-totals",
   "license": "MIT",
   "keywords": [
     "csv",
@@ -19,21 +19,21 @@
   ],
   "skills": "./skills/",
   "interface": {
-    "displayName": "Task Workbench",
-    "shortDescription": "Check tables and deliveries",
+    "displayName": "Check My Totals",
+    "shortDescription": "Trace changes in spreadsheet totals",
     "longDescription": "Compare local CSV and TSV files. See how new orders, removed refunds and changes to existing orders affect your total. If keys repeat, the report explains why it cannot match the individual rows. Check a delivery folder against a JSON checklist for missing files, row counts and field types. The skills request reports with labels hidden. Counts and amounts remain visible. Requires Python 3.10 or later on your desktop.",
     "developerName": "Minjae Kwon",
     "category": "Productivity",
-    "websiteURL": "https://github.com/Love-Ash/task-workbench",
-    "supportURL": "https://github.com/Love-Ash/task-workbench/issues",
+    "websiteURL": "https://github.com/Love-Ash/check-my-totals",
+    "supportURL": "https://github.com/Love-Ash/check-my-totals/issues",
     "defaultPrompt": [
       "Compare my two order exports and explain the change in total amounts.",
       "Check my delivery folder against the supplied contract."
     ],
-    "brandColor": "#1235D6",
+    "brandColor": "#1034CA",
     "logo": "./assets/icon.png",
     "composerIcon": "./assets/icon.png",
-    "privacyPolicyURL": "https://github.com/Love-Ash/task-workbench/blob/main/plugins/task-workbench/PRIVACY.md",
+    "privacyPolicyURL": "https://github.com/Love-Ash/check-my-totals/blob/main/plugins/check-my-totals/PRIVACY.md",
     "capabilities": [
       "Reconcile CSV and TSV totals",
       "Find missing or duplicate keys",

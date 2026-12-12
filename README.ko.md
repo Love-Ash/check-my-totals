@@ -1,10 +1,10 @@
-![Task Workbench. 검은 고양이가 접힌 주문표에서 빨간 줄 하나를 끌어낸다.](docs/assets/cover-small.png)
+![Check My Totals. 검은 고양이가 접힌 주문표에서 빨간 줄 하나를 끌어낸다.](docs/assets/cover-small.png)
 
-# Task Workbench
+# Check My Totals
 
 [English](README.md) · [바로 시작하기](START.md) · [주문표 예제](docs/practice.md) · [검사 도구](docs/tools.md) · [작업 기록 양식](templates/work-notes.md)
 
-[Claude에서 표 검토하기](plugins/task-workbench/README.md) · [Codex에서 로컬 파일 검사하기](codex-plugins/task-workbench/README.md)
+[Claude에서 표 검토하기](plugins/check-my-totals/README.md) · [Codex에서 로컬 파일 검사하기](codex-plugins/check-my-totals/README.md)
 
 주문표에서 세 행을 지웠는데 합계는 한 건 값만큼 줄었다. 나머지 두 행은 어디로 갔을까?
 
@@ -22,16 +22,20 @@
 
 그럼 A02는 지워도 됐을까? 같은 가격의 상품 두 개를 한꺼번에 주문했을 수도 있다. 주문 한 건이 여러 행에 걸칠 수 있다면 상세 항목 번호를 대조한 뒤 정리해야 한다.
 
-Task Workbench는 이런 판단을 직접 확인할 수 있도록 다섯 가지 스킬과 두 개의 검사 도구를 제공한다. 데이터 분석부터 앱 구현, 제출 파일 점검까지 필요한 부분만 골라 쓴다.
+Claude에서는 두 표를 대화창에 붙여 넣고 합계가 달라진 이유를 묻는다. Codex에서는 컴퓨터에 있는 CSV나 TSV 파일을 직접 비교하고, 제출할 폴더에 빠진 파일이 있는지도 확인할 수 있다.
 
-## 내 작업에서 시작하기
+[플러그인 설치 방법](README.md#install-a-plugin)
+
+## 과제에 쓸 도구를 함께 가져오려면
+
+저장소 전체에는 데이터 분석부터 앱 구현, 제출 파일 점검까지 필요한 작업을 골라 쓸 수 있도록 스킬 다섯 개와 검사 도구 두 개가 들어 있다.
 
 먼저 과제에서 AI 사용과 공개 저장소 접근을 허용하는지 확인한다. 허용된 환경에서는 아래 내용을 작업 중인 Codex에 한 번 전달하면 된다.
 
 ```text
 현재 과제의 작업 폴더와 기존 지침을 먼저 확인해 주세요.
-https://github.com/Love-Ash/task-workbench.git 를
-그 과제 폴더의 .prep/task-workbench에 clone해 주세요.
+https://github.com/Love-Ash/check-my-totals.git 를
+그 과제 폴더의 .prep/check-my-totals에 clone해 주세요.
 대상 폴더가 이미 있으면 덮어쓰거나 삭제하지 말고 다른 빈 경로를 쓰세요.
 가져온 저장소의 START.md를 읽고 실제 과제에 맞는 스킬을 적용해 진행해 주세요.
 ```
@@ -42,8 +46,8 @@ https://github.com/Love-Ash/task-workbench.git 를
 과제 폴더에서 실행한다. 이미 같은 경로가 있다면 다른 빈 경로를 선택한다.
 
 ```sh
-git clone https://github.com/Love-Ash/task-workbench.git .prep/task-workbench
-git -C .prep/task-workbench rev-parse HEAD
+git clone https://github.com/Love-Ash/check-my-totals.git .prep/check-my-totals
+git -C .prep/check-my-totals rev-parse HEAD
 ```
 
 커밋을 확인한 다음 [시작 요청문](docs/start.md#첫-요청문)을 전달한다. 작업 위치는 과제 폴더에 둔다. 상위 폴더에서 스킬이 자동으로 보이지 않으면 [경로를 직접 지정하는 방법](docs/start.md#스킬-호출과-인식-확인)을 따른다. 전역 설정은 바꾸지 않는다.

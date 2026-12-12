@@ -1,15 +1,16 @@
 {
-  "name": "workbench",
+  "name": "check-my-totals",
   "metadata": {
-    "description": "Compare tables and check delivery requirements in chat."
+    "version": "0.3.0",
+    "description": "Trace changes in totals and check a list of files against your requirements in chat."
   },
   "owner": {
     "name": "Minjae Kwon (Ash)"
   },
   "plugins": [
     {
-      "name": "task-workbench",
-      "source": "./plugins/task-workbench"
+      "name": "check-my-totals",
+      "source": "./plugins/check-my-totals"
     }
   ]
 }

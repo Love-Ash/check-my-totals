@@ -1,6 +1,6 @@
-![Task Workbench. A black cat pulls a red row from a folded spreadsheet.](assets/ledger.png)
+![Check My Totals. A black cat pulls a red row from a folded spreadsheet.](assets/ledger.png)
 
-# Task Workbench
+# Check My Totals
 
 Compare local CSV or TSV exports and check your delivery folder against a list of requirements. Both tools use the Python standard library.
 
@@ -46,7 +46,7 @@ Exit 0 means a report ran or the explicit checks passed. Exit 1 means a conditio
 
 The tools read files into memory. Redaction replaces column names with numbered columns in header order and labels groups by number. Artifact numbers follow contract order. Values and statistics can still be sensitive. See the [privacy notice](PRIVACY.md).
 
-The tools and examples build on [Task Workbench](https://github.com/Love-Ash/task-workbench) under the [MIT license](LICENSE).
+The tools and examples build on [Check My Totals](https://github.com/Love-Ash/check-my-totals) under the [MIT license](LICENSE).
 
 ## Ask in Codex
 

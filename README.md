@@ -1,14 +1,14 @@
-![Task Workbench. A black cat pulls a red row from a folded spreadsheet.](docs/assets/cover.png)
+![Check My Totals. A black cat pulls a red row from a folded spreadsheet.](docs/assets/cover.png)
 
 <div align="center">
 
-[Try the sample](#where-did-20020-go)　·　[Claude](plugins/task-workbench/README.md)　·　[Codex](codex-plugins/task-workbench/README.md)　·　[한국어](README.ko.md)
+[Try the sample](#where-did-20020-go)　·　[Claude](plugins/check-my-totals/README.md)　·　[Codex](codex-plugins/check-my-totals/README.md)　·　[한국어](README.ko.md)
 
 </div>
 
-# Task Workbench
+# Check My Totals
 
-When a spreadsheet loses three rows, do you know exactly why its total changed? Task Workbench helps you trace the difference, then checks whether the files you plan to deliver meet the requirements.
+Which rows changed your total? Paste two small tables into Claude or compare local CSV and TSV files in Codex. You can also check for missing files before you send the results.
 
 ## Where did 200.20 go?
 
@@ -28,8 +28,8 @@ That explains the arithmetic. Was the second A02 a duplicate? A customer could h
 
 | You have | Start here | What gets checked |
 | :--- | :--- | :--- |
-| A few rows you can paste into chat | [Claude plugin](plugins/task-workbench/README.md) | Totals, repeated IDs and a checklist you supply |
-| A folder of exports and a delivery contract | [Codex desktop plugin](codex-plugins/task-workbench/README.md) | Local CSV, TSV and JSON files, with report labels hidden by default in the skills |
+| A few rows you can paste into chat | [Claude plugin](plugins/check-my-totals/README.md) | Totals, repeated IDs and a checklist you supply |
+| A folder of exports and a delivery contract | [Codex desktop plugin](codex-plugins/check-my-totals/README.md) | Local CSV, TSV and JSON files, with report labels hidden by default in the skills |
 | A project with its own requirements | [Project toolkit](START.md) | Five skills covering scope, analysis, app delivery, verification and explaining decisions |
 
 ### Run the example on your machine
@@ -56,8 +56,8 @@ Expect exit code 1. The sample includes the orders file but omits the required s
 <summary>Claude Code</summary>
 
 ```sh
-claude plugin marketplace add Love-Ash/task-workbench
-claude plugin install task-workbench@workbench
+claude plugin marketplace add Love-Ash/check-my-totals
+claude plugin install check-my-totals@check-my-totals
 ```
 
 Paste two small tables using the same aliases for each order. This edition cannot inspect local files.
@@ -68,11 +68,11 @@ Paste two small tables using the same aliases for each order. This edition canno
 <summary>Codex with local file access</summary>
 
 ```sh
-codex plugin marketplace add Love-Ash/task-workbench
-codex plugin add task-workbench@workbench
+codex plugin marketplace add Love-Ash/check-my-totals
+codex plugin add check-my-totals@check-my-totals
 ```
 
-Use the [desktop tool examples](codex-plugins/task-workbench/README.md) for redacted reports and per-key changes. These options belong to the tools bundled with that plugin. The original tools at the repository root have their own [reference](docs/tools.md).
+Use the [desktop tool examples](codex-plugins/check-my-totals/README.md) for redacted reports and per-key changes. These options belong to the tools bundled with that plugin. The original tools at the repository root have their own [reference](docs/tools.md).
 
 </details>
 
@@ -80,4 +80,4 @@ Use the [desktop tool examples](codex-plugins/task-workbench/README.md) for reda
 
 Keep the original export. Replace names with stable aliases and use only the columns you need. Even a redacted report can expose amounts or identify a small group. The local tools make no network requests. Your chat provider can process the content and tool results you give it.
 
-[Privacy](plugins/task-workbench/PRIVACY.md) · [Report an issue](https://github.com/Love-Ash/task-workbench/issues) · [MIT license](LICENSE)
+[Privacy](plugins/check-my-totals/PRIVACY.md) · [Report an issue](https://github.com/Love-Ash/check-my-totals/issues) · [MIT license](LICENSE)
